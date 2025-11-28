@@ -9,7 +9,6 @@ domains:
     - Configuration Management
 ---
 -->
-### Procedure
 
  ### References
 Number |  Title                                   |
