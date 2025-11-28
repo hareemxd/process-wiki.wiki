@@ -10,7 +10,7 @@ domains:
 ---
 -->
 ### Procedure
-# Version Control
+
  ### References
 Number |  Title                                   |
 | ----- | --------------------------------------- |
